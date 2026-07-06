@@ -1,0 +1,74 @@
+:root{
+  --accent-hex: #8B5CF6;
+  --soft-rgb: rgb(255,192,203); 
+  --deep-hsl: hsl(200,80%,40%);
+}
+
+body{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  background: light-gray;
+  color: dark red;
+}
+
+.site-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding: 1rem 4vw; ;
+  color:blue;
+  border-bottom: 4px solid green-yellow;
+}
+
+.site-header h1{ 
+  margin: 0 0.5rem 0 0;
+  font-size: 1.5px;
+}
+
+.site-nav a{ 
+  color: blue;
+  margin-left: 1rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+}
+
+.site-nav a:hover{ 
+  background: rgba(255,255,255,0.12);
+}
+
+
+#main{
+  max-width: 900px; 
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: rgba(255,255,255,0.8);
+  border-radius: 0.5rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.menu-item{
+  padding: 0.6rem 0.75rem;
+  margin: 0.4rem 0;
+  border: 1px solid blue;
+  border-left: 4px solid var(--accent-hex);
+}
+
+.menu-item:hover{
+  transform: translateX(6px);
+  background: green;}
+
+.site-footer{
+  text-align:center;
+  padding: 1rem 2vw;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(0,0,0,0.06);
+  background: #fff0f6;
+}
+
+@media (max-width: 600px){
+  .site-header{padding: 0.75rem 3vw}
+  .site-header h1{font-size: 1.25rem}
+  #main{margin: 1rem; padding: 1rem}
+  .site-nav a{margin-left:0.6rem; font-size:0.95rem}
+}
